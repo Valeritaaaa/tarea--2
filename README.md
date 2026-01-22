@@ -1,4 +1,3 @@
-Valeria Sánchez Roldán C5J699
 ¿Qué es una hilera de caracteres?
 Una hilera de caracteres es una secuencia de caracteres, ya sean número, letras o símbolos, son representadas por la clase String, objeto fundamental el cual es utilizado para manejar texto, y se declara entre comillas dobles. Permite realizar operaciones como concatenación o conversión a mayúsculas/minúsculas, usando métodos como length(), concat(), o toUpperCase(). 
 Las hileras de caracteres se utilizan para manejar cadenas de texto. 
@@ -24,4 +23,4 @@ Ejemplo
 String text = “Hello word”;
 •	También se utilizan los operadores de comparación == ¡=
 •	Operadores de concatenación con asignación *=
-
+Valeria Sánchez Roldán C5J699
